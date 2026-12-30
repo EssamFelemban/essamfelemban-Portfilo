@@ -3,7 +3,7 @@
 Sign-in scope: Personal account area (Recommended) 
 Make Dashboard for me that allowed me Edit anything that I need add/Remove/Change...etc
 
-beside hire me Sign in button (only for me as admin email: essamfelemban@gmail.com / Password: #Goon_5656)
+beside hire me Sign in button (only for me as admin email / Password)
 
 This project was built with [Lovable](https://lovable.dev).
 
