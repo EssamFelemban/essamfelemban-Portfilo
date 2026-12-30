@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Site content lives in Lovable Cloud tables and is read and written only through `src/lib/portfolio.functions.ts`; `src/data/portfolio.ts` holds the shared content types and the fallback text. Why: one path keeps the public site and the dashboard in sync.
+- Dashboard access is the `admin` row in `public.user_roles` checked with `has_role` (in RLS and in server functions), never an email comparison in app code. Why: Lovable Auth tokens carry no email and roles must not be self-granted.
+- The portfolio look is driven by the CSS variables in the "Portfolio theme" block of `src/styles.css` (ported from the original site). Why: keeps the imported design intact.

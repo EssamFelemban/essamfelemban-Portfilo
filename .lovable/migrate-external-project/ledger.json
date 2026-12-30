@@ -1,0 +1,72 @@
+[
+ {
+  "capability": "code",
+  "source": "Next.js 15 app (Zoer export)",
+  "outcome": "port to TanStack Start",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "schema",
+  "source": "tables inferred from src/lib/portfolio-db.ts (no schema in archive)",
+  "outcome": "recreate in Lovable Cloud",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "records",
+  "source": "no export in archive; DEFAULT_CONTENT fallback",
+  "outcome": "seed from DEFAULT_CONTENT",
+  "status": "pending",
+  "next_action": "site seeded from the archive's built-in text; ask owner whether the old site had edited content to carry over"
+ },
+ {
+  "capability": "auth identities",
+  "source": "single admin, external auth + admins allow-list",
+  "outcome": "Lovable Auth, admin role for owner account",
+  "status": "pending",
+  "next_action": "owner to confirm which email is admin; current admin is the project owner's account"
+ },
+ {
+  "capability": "authorization",
+  "source": "admins table + signed cookie",
+  "outcome": "user_roles + has_role RLS",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "uploaded file bytes",
+  "source": "none",
+  "outcome": "n/a",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "external providers",
+  "source": "@zoerai/integration, zoer_proxy (platform runtime)",
+  "outcome": "dropped as platform metadata",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "public endpoints",
+  "source": "/api/health, /api/admin/*",
+  "outcome": "admin APIs become server functions; health dropped",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "secrets",
+  "source": "ADMIN_SESSION_SECRET, DATABASE_* (source platform)",
+  "outcome": "not needed",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "verification",
+  "source": "-",
+  "outcome": "browser + tests",
+  "status": "verified",
+  "next_action": "owner's own sign-in on the published site not exercised"
+ }
+]
