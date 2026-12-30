@@ -24,8 +24,8 @@
   "capability": "auth identities",
   "source": "single admin, external auth + admins allow-list",
   "outcome": "Lovable Auth, admin role for owner account",
-  "status": "pending",
-  "next_action": "owner to confirm which email is admin; current admin is the project owner's account"
+  "status": "verified",
+  "next_action": "owner confirmed essamfelemban0@gmail.com as the admin account"
  },
  {
   "capability": "authorization",
